@@ -65,11 +65,13 @@ django42 = [
 ]
 quality = [
     {include-group = "test"},
+    "build",
     "edx-lint",
     "pycodestyle",
     "pylint",
     "pylint-celery",
     "pylint-django",
+    "twine",
 ]
 ci = [
     "tox",

@@ -84,11 +84,13 @@ Configuration in Studio
 -----------------------
 
 ``Video Location``: The ID of the Video Component, eg:
-    ``cf5557d7eee9408786116f9fead8b2ba``
+``cf5557d7eee9408786116f9fead8b2ba``
+
 ``Problem Timemap``: A JSON dictionary with:
-    - timestamps (in seconds, as a string) as keys
-    - a problem component ID as the value, eg:
-    ``{"5": "10fd296e593e404ba999d78c6a76db84"}``
+
+- timestamps (in seconds, as a string) as keys
+- a problem component ID as the value, eg:
+  ``{"5": "10fd296e593e404ba999d78c6a76db84"}``
 
 This would display the Problem ``10fd29...`` 5 seconds into Video ``cf5557...``.
 
